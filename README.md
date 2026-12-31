@@ -20,10 +20,10 @@
   <a href="https://github.com/open-img-cloud/ubuntu-22.04/issues">Report an issue</a>
 </p>
 
-Ubuntu 22.04 LTS "Jammy Jellyfish" cloud image (qcow2) for **OpenStack** and **Proxmox**: the official
-Ubuntu server cloud image, verified, made ready for both clouds with the same rules as every
-[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested
-on a real OpenStack before it is published.
+Ubuntu 22.04 LTS "Jammy Jellyfish" cloud image (qcow2) for **OpenStack** and **Proxmox**: the
+official Ubuntu server cloud image, verified, made ready for both clouds with the same rules as
+every [openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and
+boot-tested on a real OpenStack before it becomes the `latest/` version.
 
 ## At a glance
 
